@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#17142c" />
+  <meta name="description" content="A tiny dreamy garden made to bring a smile." />
+  <title>A Little Garden for Madam Ji ✨</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
+  <header class="topbar"><div class="brand"><span class="brand-mark">✿</span> tiny happy place</div><div class="top-note">made with a little mischief <span>✦</span></div></header>
+  <main>
+    <section class="hero" id="home">
+      <div class="eyebrow"><span class="sparkle">✧</span> A SPECIAL DELIVERY <span class="sparkle">✧</span></div>
+      <h1>Welcome to your<br><em>happy little garden,</em><br>Madam Ji.</h1>
+      <p class="intro">A tiny corner of the internet where worries take a break<br class="desktop-only"> and butterflies have absolutely no responsibilities.</p>
+      <div class="scene-wrap">
+        <div class="scene-halo"></div>
+        <canvas id="garden-canvas" aria-label="A dreamy 3D garden with flowers and floating lights"></canvas>
+        <div class="scene-caption"><span class="pulse-dot"></span> garden is blooming just for you</div>
+        <div class="float-tag tag-left">no tension allowed ☁️</div>
+        <div class="float-tag tag-right">smile department 🌷</div>
+      </div>
+      <button class="primary-btn" id="surpriseBtn">Open your little surprise <span>↗</span></button>
+      <div class="scroll-hint">THERE'S MORE BELOW <span>↓</span></div>
+    </section>
+
+    <section class="surprise-section" id="surprise">
+      <div class="section-kicker">✦ OFFICIAL NOTICE ✦</div>
+      <h2>Madam Ji, you have<br><em>important duties.</em></h2>
+      <div class="duty-grid">
+        <article class="duty-card"><div class="duty-icon">🌼</div><h3>Duty #01</h3><p>Take one deep breath. The world can wait for 10 seconds.</p></article>
+        <article class="duty-card featured"><div class="duty-icon">😌</div><h3>Duty #02</h3><p>Stop being so strict with yourself. Even phones need charging!</p></article>
+        <article class="duty-card"><div class="duty-icon">🦋</div><h3>Duty #03</h3><p>Accept at least one silly smile. This is a non-negotiable order.</p></article>
+      </div>
+      <button class="secondary-btn" id="letterBtn">I have one more thing to say 💌</button>
+    </section>
+
+    <section class="letter-section hidden" id="letterSection" aria-live="polite">
+      <div class="letter-card">
+        <div class="letter-stamp">✿</div>
+        <div class="section-kicker">A NOTE FROM YOUR SOLUTION DEPARTMENT</div>
+        <h2>Dear Madam Ji,</h2>
+        <p>Today's mood may be a little cloudy, but please remember: one bad day doesn't get to spoil your whole sky.</p>
+        <p>Thoda paani, thoda rest, aur thodi si hasi. Baaki duniya ki tension kal ki meeting mein dekhenge. 😌</p>
+        <p>And if the smile is missing, please contact the garden management. We are highly unqualified, but very dedicated. 😂</p>
+        <div class="letter-sign">Your officially appointed<br><strong>Solution Department ✨</strong></div>
+        <button class="primary-btn small-btn" id="bloomBtn">Make the garden bloom 🌸</button>
+      </div>
+    </section>
+
+    <section class="finale" id="finale">
+      <div class="finale-flower">✿</div>
+      <h2>One last tiny reminder:</h2>
+      <p>You deserve peaceful moments, silly laughs,<br>and people who listen without judging.</p>
+      <div class="finale-line">Now go collect a little happiness. 🌷</div>
+      <button class="text-btn" id="againBtn">↺ Visit the garden again</button>
+    </section>
+  </main>
+  <footer>crafted with ✦, a little code & lots of good wishes <span>© 2026</span></footer>
+  <div class="toast" id="toast" role="status">A flower for you! 🌸</div>
+  <script src="https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
